@@ -32,6 +32,7 @@ title: "Research"
   
 # Conference Presentations / Workshops
 
+- 51st Simposio De La Asociación Española De Economía (SAEe) - 2026, Universidad de Las Palmas de Gran Canaria.
 - The 2026 annual meeting of the Society of Economics of the Household (SEHO) - University of Pavia.
 - The 2025 annual meeting of the Society of Economics of the Household (SEHO) - 2025, Universidad de Zaragoza.
 - Early Career & PhD Workshop on SocioEconomic Mobility and Public Policies (WEIPO) - 2025, Universidad de Alcalá.
